@@ -1,1 +1,1 @@
-Welcome to the MetalSlug wiki!
+En esta pequeña guía aprenderás a jugar al metal slug
