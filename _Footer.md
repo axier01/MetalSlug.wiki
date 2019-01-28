@@ -1,0 +1,1 @@
+`* * ![](https://github.com/axier01/MetalSlug/blob/master/Captura1.PNG)`
